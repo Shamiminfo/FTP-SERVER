@@ -1,0 +1,22 @@
+FTP Server
+Copyright 2026 Md. Shamim Hossen
+
+This product includes software developed by Md. Shamim Hossen.
+Licensed under the Apache License, Version 2.0 (SPDX: Apache-2.0).
+
+-------------------------------------------------------------------------------
+Third-Party Components & Assets
+-------------------------------------------------------------------------------
+
+This project depends on third-party packages declared in pubspec.yaml and
+resolved in pubspec.lock (including Flutter SDK, Dart packages from pub.dev,
+and AndroidX/Gradle libraries). Each third-party package remains subject to
+its own respective license (such as BSD-3-Clause, MIT, or Apache-2.0).
+
+Bundled font files in assets/fonts/:
+- Roboto (Roboto-Regular.ttf, Roboto-Bold.ttf) — Apache License 2.0 / Google Fonts
+- Noto Sans Bengali (NotoSansBengali-Regular.ttf, NotoSansBengali-Bold.ttf) — SIL Open Font License 1.1 / Google Fonts
+
+Bundled visual/animation assets in assets/animation/, assets/icons/,
+assets/images/, and assets/onbording_image/ remain subject to their
+respective original authors' terms.

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ftp_server_running">FTP Server Running</string>
+    <string name="stop_server">Stop Server</string>
+    <string name="ftp_server_background_service">FTP Server Background Service</string>
+    <string name="keeps_ftp_server_running">Keeps the FTP server running in background</string>
+</resources>
