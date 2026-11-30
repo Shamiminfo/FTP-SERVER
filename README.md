@@ -21,9 +21,6 @@ An open-source Flutter-based **FTP / FTPS** and **HTTP / HTTPS** file-sharing se
 
 ---
 
-## Screenshots
-
-> Screenshots will be added from verified Android builds in a future documentation update.
 
 ---
 
